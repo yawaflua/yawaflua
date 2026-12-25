@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" style="font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;">
 <rect width="480" height="250" rx="6" fill="#fff" stroke="#e1e4e8"/>
 <text x="16" y="28" font-size="15" font-weight="600" fill="#24292e">Most used languages</text>
-<rect x="16.00" y="44" width="290.74" height="8" fill="#3178c6"/>
-<rect x="306.74" y="44" width="84.55" height="8" fill="#ededed"/>
-<rect x="391.28" y="44" width="29.25" height="8" fill="#00ADD8"/>
-<rect x="420.53" y="44" width="11.99" height="8" fill="#f34b7d"/>
+<rect x="16.00" y="44" width="290.55" height="8" fill="#3178c6"/>
+<rect x="306.55" y="44" width="84.49" height="8" fill="#ededed"/>
+<rect x="391.04" y="44" width="29.47" height="8" fill="#00ADD8"/>
+<rect x="420.50" y="44" width="12.02" height="8" fill="#f34b7d"/>
 <rect x="432.52" y="44" width="11.30" height="8" fill="#3572A5"/>
-<rect x="443.83" y="44" width="11.02" height="8" fill="#178600"/>
-<rect x="454.85" y="44" width="4.07" height="8" fill="#f1e05a"/>
+<rect x="443.81" y="44" width="11.01" height="8" fill="#178600"/>
+<rect x="454.82" y="44" width="4.10" height="8" fill="#f1e05a"/>
 <rect x="458.92" y="44" width="1.73" height="8" fill="#41b883"/>
 <rect x="460.65" y="44" width="1.69" height="8" fill="#ededed"/>
 <rect x="462.34" y="44" width="1.66" height="8" fill="#b07219"/>
@@ -19,7 +19,7 @@
 <text x="266" y="96" fill="#586069" font-size="11">18.9%</text>
 <circle cx="22" cy="108" r="6" fill="#00ADD8"/>
 <text x="34" y="112" fill="#24292e" font-size="12">Go</text>
-<text x="34" y="126" fill="#586069" font-size="11">6.5%</text>
+<text x="34" y="126" fill="#586069" font-size="11">6.6%</text>
 <circle cx="254" cy="108" r="6" fill="#f34b7d"/>
 <text x="266" y="112" fill="#24292e" font-size="12">C++</text>
 <text x="266" y="126" fill="#586069" font-size="11">2.7%</text>
